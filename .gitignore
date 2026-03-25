@@ -1,0 +1,74 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyo
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# AI agent files
+CLAUDE.md
+AGENTS.md
+.claude/
+
+# Logs
+logs/
+*.log
+
+# Large ML model blobs
+models/
+*.bin
+*.pt
+*.pth
+
+# Data outputs
+*_classified.csv
+data/*.csv
+data/*.json
+
+# Test coverage
+.coverage
+coverage.xml
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Spreadsheets & office temp files
+*.xlsx
+~$*.xlsx
+*.docx
+~$*.docx
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

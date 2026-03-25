@@ -1,0 +1,31 @@
+intent_classifier:
+  model:
+    type: "facebook/bart-large-mnli"
+    device: "cuda"  # or "cpu" for CPU-only processing
+    cache_dir: "./models"
+
+  thresholds:
+    default: 0.4
+    informational: 0.4
+    navigational: 0.5
+    commercial: 0.4
+    transactional: 0.45
+
+  batch_processing:
+    batch_size: 1000  # Increased for GPU - reduce if out of memory
+    max_workers: 4
+
+  output:
+    format: "csv"
+    append_to_source: true
+    database_export: false
+
+  retry:
+    max_attempts: 3
+    base_delay: 1.0  # seconds
+    max_delay: 10.0  # seconds
+
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "logs/intent_classifier.log"
